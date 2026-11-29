@@ -1,0 +1,8 @@
+{
+  "qa": {
+    "products": ["Sauce Labs Backpack", "Sauce Labs Bike Light"]
+  },
+  "uat": {
+    "products": ["Sauce Labs Bolt T-Shirt", "Sauce Labs Fleece Jacket"]
+  }
+}

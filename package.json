@@ -1,0 +1,38 @@
+{
+  "name": "enterprise-automation-framework",
+  "version": "1.0.0",
+  "description": "Playwright + TypeScript test automation framework: role-based auth, multi-environment config, UI + API tests, Allure reporting and GitHub Actions CI.",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:qa": "cross-env TEST_ENV=qa playwright test",
+    "test:uat": "cross-env TEST_ENV=uat playwright test",
+    "test:ui": "playwright test --project=standard-user --project=performance-user",
+    "test:api": "playwright test --project=api",
+    "test:smoke": "playwright test --grep \"@smoke|authenticate as\"",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report",
+    "allure:generate": "allure generate allure-results --clean -o allure-report",
+    "allure:open": "allure open allure-report",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "typecheck": "tsc --noEmit",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.17.0",
+    "@faker-js/faker": "^9.3.0",
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.10.0",
+    "allure-commandline": "^2.32.0",
+    "allure-playwright": "^3.0.7",
+    "cross-env": "^7.0.3",
+    "dotenv": "^16.4.7",
+    "eslint": "^9.17.0",
+    "eslint-plugin-playwright": "^2.1.0",
+    "husky": "^9.1.7",
+    "prettier": "^3.4.2",
+    "typescript": "^5.7.2",
+    "typescript-eslint": "^8.18.0"
+  }
+}
